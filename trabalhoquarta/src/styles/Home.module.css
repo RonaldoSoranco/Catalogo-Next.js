@@ -1,0 +1,16 @@
+.vitrine {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content:center;
+  padding: 20px;
+  gap: 20px; /* Espaço entre os card pq tava tudogrudadão */
+}
+
+.header {
+  text-align: center;
+}
+
+.carregando {
+  text-align: center;
+  margin: 40px;
+}

@@ -1,0 +1,118 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+/* Quadradinho */
+.card {
+  width: 280px;
+  border: 1px  black;
+  border-radius: 10px;
+  padding: 20px;
+  background-color: white;
+  color: black;
+  
+  display: flex;
+  flex-direction: column; /* Deixa a imagem em cima e o texto embaixo */
+  align-items: center;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px; /* Espaço entre a imagem e o texto */
+}
+
+.imagem {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.cabecalho {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.rodape {
+  text-align: center;
+  padding: 20px;
+  background-color: black;
+  color: white;
+  margin-top: 40px;
+}
+
+.grupo-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.grupo-input label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.grupo-input input {
+  padding: 10px;
+  border: 1px  black;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.primario {
+  background-color: blue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
